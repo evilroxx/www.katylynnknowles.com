@@ -14,16 +14,15 @@
 <meta property="og:description" content="New website coming soon.">
 <meta property="og:url" content="https://katylynnknowles.com/">
 <style>
-@font-face{font-family:"Instrument Serif";src:url(/assets/instrument-serif-regular.woff2) format("woff2");font-display:swap}
-@font-face{font-family:"Instrument Serif";font-style:italic;src:url(/assets/instrument-serif-italic.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Lilita One";src:url(/assets/lilita-one.woff2) format("woff2");font-display:swap}
 *{box-sizing:border-box;margin:0}
 html{background:#a9683a;color:#fff6e6}
-body{--feet:clamp(130px,min(27vh,42vw),270px);min-height:100vh;min-height:100svh;display:grid;grid-template-rows:1fr var(--feet);overflow-x:clip;font-family:"Instrument Serif",Georgia,serif;text-align:center}
+body{--feet:clamp(130px,min(27vh,42vw),270px);min-height:100vh;min-height:100svh;display:grid;grid-template-rows:1fr var(--feet);overflow-x:clip;font-family:"Lilita One","Arial Rounded MT Bold",sans-serif;text-align:center}
 /* The stage curtain, hanging just above the floor. */
 .curtain{position:relative;z-index:1;display:grid;place-content:center;padding:clamp(84px,14vh,130px) 24px clamp(40px,7vh,72px);background:radial-gradient(ellipse at 50% 45%,rgba(255,190,120,.2),transparent 62%),repeating-linear-gradient(90deg,#8c1622 0 1.4%,#a01c2a 2.8%,#7a121d 4.6%,#650d17 5.7%,#8c1622 7%);border-bottom:12px solid #e0ab45;box-shadow:0 14px 22px rgba(50,16,6,.5)}
 .curtain::before{content:"";position:absolute;inset:0 0 auto;height:clamp(50px,9vh,84px);background:radial-gradient(ellipse 50% 100% at 50% 0,#6b0e19 0 88%,#e0ab45 89% 97%,transparent 98%) 50% 0/clamp(130px,16.67vw,240px) 100% repeat-x;filter:drop-shadow(0 6px 6px rgba(40,5,8,.45))}
-h1{font-weight:400;font-size:clamp(3.5rem,11vw,9.2rem);line-height:.93;letter-spacing:-.02em;text-wrap:balance;text-shadow:0 3px 18px rgba(50,4,10,.55)}
-p{font-style:italic;font-size:clamp(1.6rem,3.2vw,2.5rem);line-height:1.25;margin-top:.6em;color:#ffe0a0;text-shadow:0 2px 10px rgba(50,4,10,.6)}
+h1{font-weight:400;font-size:clamp(4.2rem,9.6vw,9.5rem);line-height:.92;text-wrap:balance;text-shadow:0 .055em 0 #4a0711,0 .11em .22em rgba(40,3,8,.5)}
+p{font-size:clamp(1.55rem,3vw,2.6rem);line-height:1.2;margin-top:.75em;color:#ffdc8f;text-shadow:0 .07em 0 #4a0711}
 .floor{position:relative;background:linear-gradient(#5e3018,#b9763f 34%,#c98749 100%)}
 .floor::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 30px,rgba(80,38,14,.35) 30px 32px)}
 .floor svg{position:absolute;inset:0;width:100%;height:100%}
